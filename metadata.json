@@ -1,0 +1,6 @@
+{
+  "name": "TimeScript — 26s Voice Time-Coded Transcript Studio",
+  "description": "Synchronized time-script extractor, waveform player, and SRT/VTT/LRC subtitle exporter for voice recordings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
